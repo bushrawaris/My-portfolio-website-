@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+    --font-display: 'Space Grotesk', sans-serif;
+    --radius: 0.5rem;
+    
+    /* Light Theme (Default) */
+    --color-background: 0 0% 100%;
+    --color-foreground: 222 47% 11%;
+    
+    --color-card: 0 0% 98%;
+    --color-card-foreground: 222 47% 11%;
+    
+    --color-popover: 0 0% 100%;
+    --color-popover-foreground: 222 47% 11%;
+    
+    --color-primary: 263 70% 50%;
+    --color-primary-foreground: 0 0% 100%;
+    
+    --color-secondary: 210 40% 96%;
+    --color-secondary-foreground: 222 47% 11%;
+    
+    --color-muted: 210 40% 96%;
+    --color-muted-foreground: 215 16% 47%;
+    
+    --color-accent: 210 40% 96%;
+    --color-accent-foreground: 222 47% 11%;
+    
+    --color-destructive: 0 84% 60%;
+    --color-destructive-foreground: 0 0% 100%;
+    
+    --color-border: 214 32% 91%;
+    --color-input: 214 32% 91%;
+    --color-ring: 263 70% 50%;
+  }
+
+  .dark {
+    /* Dark Theme */
+    --color-background: 224 71% 4%;
+    --color-foreground: 210 40% 98%;
+    
+    --color-card: 222 47% 11%;
+    --color-card-foreground: 210 40% 98%;
+    
+    --color-popover: 222 47% 11%;
+    --color-popover-foreground: 210 40% 98%;
+    
+    --color-primary: 263 70% 50%;
+    --color-primary-foreground: 210 40% 98%;
+    
+    --color-secondary: 217 19% 27%;
+    --color-secondary-foreground: 210 40% 98%;
+    
+    --color-muted: 217 19% 27%;
+    --color-muted-foreground: 215 20% 65%;
+    
+    --color-accent: 217 19% 27%;
+    --color-accent-foreground: 210 40% 98%;
+    
+    --color-destructive: 0 62% 30%;
+    --color-destructive-foreground: 210 40% 98%;
+    
+    --color-border: 217 19% 27%;
+    --color-input: 217 19% 27%;
+    --color-ring: 263 70% 50%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    transition: background-color 300ms, color 300ms;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-white/50;
+  }
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-purple-400;
+  }
+}
